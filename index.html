@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Color Swatches</title>
+
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: sans-serif;
+            background: #ffffff;
+        }
+
+        .canvas {
+            text-align: center; /* Centers h1, h2, and inline elements like spans */
+            margin-top: 40px;
+        }
+
+        /* Heading styles */
+        .canvas h1 {
+            margin-bottom: 20px;
+        }
+
+        .canvas h2 {
+            margin-top: 25px;
+        }
+
+        /* Swatch box styles */
+        .button {
+            display: inline-block;
+            border:2px solid #161616;
+            width: 50px;
+            height: 50px;
+            margin: 8px;
+            border-radius: 6px;
+            cursor: pointer;
+            box-shadow: 4px 4px  rgba(0,0,0,0.3);
+        }
+
+        /* Individual colors */
+        #gray {
+            background-color: gray;
+        }
+
+        #black {
+            background-color: black;
+        }
+
+        #fuchsia {
+            background-color: fuchsia;
+        }
+
+        #teal {
+            background-color: teal;
+        }
+    </style>
+
+</head>
+<body>
+    <div class="canvas">
+        <h1>Color Switcher</h1>
+        <span class="button" id="gray"></span>
+        <span class="button" id="black"></span>
+        <span class="button" id="fuchsia"></span>
+        <span class="button" id="teal"></span>
+    
+        <h2>Try clicking one of the color swatches to have the background change to that color!</h2>
+    </div>
+
+    <script src="source_code.js"></script>
+</body>
+</html>

@@ -1,0 +1,7 @@
+Here I will note down all the doubts I face while doing this project
+for a better clarification later on.
+
+--------------------------DOUBTS-------------------------
+What is the difference between "span" and "button" tag in HTML?
+What is the difference between "class" and "id" property in HTML?
+What implication does it have on using each of them?
